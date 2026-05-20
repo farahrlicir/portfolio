@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Your Name - Junior Machine Learning Engineer Portfolio" />
+  <title>Portfolio</title>
+  <script src="script.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class=" text-gray-800">
+
+<!-- HEADER -->
+ <header class=" shadow-sm p-4 flex justify-between items-center">
+  <h1 class="text-xl font-bold">Your Name</h1>
+
+  <!-- button -->
+  <button onclick="toggleMenu()" class="md:hidden text-2xl">
+    ☰
+  </button>
+
+  <!-- nav -->
+  <nav id="nav" class="hidden md:flex gap-6 text-sm font-medium">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+  <!-- HERO -->
+  <section id="hero" class="text-center py-16 md:py-24  text-white px-4">
+    <h2 class="text-3xl md:text-5xl font-bold mb-3">
+      Junior Machine Learning Engineer
+    </h2>
+    <p class="text-base md:text-lg opacity-90">
+      I build data-driven models and intelligent systems.
+    </p>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="max-w-4xl mx-auto py-12 md:py-16 px-4">
+    <h2 class="text-2xl font-bold mb-4">About Me</h2>
+    <p class="text-gray-600 leading-relaxed">
+      Brief intro: your background, AI studies, interests (ML, DL, data).
+    </p>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="bg-gray-100 py-12 md:py-16 px-4">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-2xl font-bold mb-8">ML Projects</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <article class="bg-white p-5 md:p-6 rounded-xl shadow hover:shadow-lg transition">
+          <h3 class="text-lg md:text-xl font-semibold mb-2">Project Title</h3>
+          <p class="text-gray-600 mb-4 text-sm md:text-base">
+            Problem → Dataset → Model → Results
+          </p>
+
+          <ul class="text-xs md:text-sm text-gray-500 space-y-1">
+            <li>Algorithm: Logistic Regression</li>
+            <li>Accuracy: XX%</li>
+            <li>Tools: Python, Scikit-learn</li>
+          </ul>
+        </article>
+
+        <article class="bg-white p-5 md:p-6 rounded-xl shadow hover:shadow-lg transition">
+          <h3 class="text-lg md:text-xl font-semibold mb-2">Project Title</h3>
+          <p class="text-gray-600 text-sm md:text-base">
+            Short explanation of another ML project.
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="max-w-6xl mx-auto py-12 md:py-16 px-4">
+    <h2 class="text-2xl font-bold mb-8">Skills</h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+
+      <div>
+        <h3 class="font-semibold mb-2">Programming</h3>
+        <ul class="text-gray-600 space-y-1 text-sm md:text-base">
+          <li>Python</li>
+          <li>JavaScript</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="font-semibold mb-2">Machine Learning</h3>
+        <ul class="text-gray-600 space-y-1 text-sm md:text-base">
+          <li>Regression</li>
+          <li>Classification</li>
+          <li>Model Evaluation</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="font-semibold mb-2">Tools</h3>
+        <ul class="text-gray-600 space-y-1 text-sm md:text-base">
+          <li>Scikit-learn</li>
+          <li>Pandas</li>
+          <li>TensorFlow / PyTorch</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="bg-white py-12 md:py-16 px-4">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-2xl font-bold mb-4">Experience / Education</h2>
+
+      <article class="p-4 border rounded-lg">
+        <h3 class="font-semibold">Master's in AI</h3>
+        <p class="text-gray-600 text-sm md:text-base">
+          University name - Key subjects, projects
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class=" text-white py-12 md:py-16 text-center px-4">
+    <h2 class="text-2xl font-bold mb-4">Contact</h2>
+    <p>Email: your@email.com</p>
+    <p>GitHub: link</p>
+    <p>LinkedIn: link</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="text-center py-6 text-sm text-gray-500">
+    © 2026 Farah Ghouti Portfolio. All rights reserved.
+  </footer>
+
+</body>
+</html>
